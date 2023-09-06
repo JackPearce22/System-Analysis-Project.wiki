@@ -1,9 +1,9 @@
-Millikin Mobile App:
+## Millikin Mobile App:
 
 
 ![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MillikinMobileDesign.png)
 
-Person, Student, & Faculty classes:
+## Person, Student, & Faculty classes:
 
 Provide reasoning behind the Classes and Functions you decided on - 3pts
 Graded on: Logical reasoning, connection to model, and grammar/spelling
