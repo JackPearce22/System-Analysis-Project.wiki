@@ -5,6 +5,8 @@
 
 ## Person, Student, & Faculty classes:
 
+![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/IMG_3182.jpg)
+
 Provide reasoning behind the Classes and Functions you decided on - 3pts
 Graded on: Logical reasoning, connection to model, and grammar/spelling
 
