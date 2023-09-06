@@ -1,4 +1,4 @@
-![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MillikinMobileDesign.png)
+![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/Wireframe_Sketch_MillikinApp.png)
 
 
 Wireframe for mobile app conversion
