@@ -7,8 +7,9 @@ List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
 
 Applying
+Setting up a visit
 Finding Majors
-
+News
 
 
 Items removed from the homepage
