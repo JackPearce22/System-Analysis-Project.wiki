@@ -1,6 +1,6 @@
 
 <img src="https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb1.jpeg" alt="drawing" width="200"/>
-<img src="https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb2.jpeg" alt="drawing2" width="800"/>
+<img src="https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb2.jpeg" alt="drawing2" width="600"/>
 
 
 
