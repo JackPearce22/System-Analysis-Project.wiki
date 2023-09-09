@@ -1,4 +1,6 @@
-![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb1.jpeg =100x20)![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb2.jpeg)
+![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb1.jpeg =100x20)
+<img src="https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb1.jpeg" alt="drawing" width="200"/>
+![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/MUWeb2.jpeg)
 
 
 Wireframe for mobile app conversion
