@@ -12,7 +12,7 @@ Below is a draft sketch of the UI (wireframe mockup) storyboard for the pages be
 
 The essential overall function of the academic and plan of study pages is to allow students to see an overview of the courses within a degree path and describe both the degree paths themselves and the courses.
 
-Homepage - * Launching Pad to other parts of website based on need. This should prioritize bringing in new students based on feedback from various stakeholder groups which showed that most current students, staff, and alumni use Google to find their needed page (and don't use the homepage much).
+Homepage - Launching Pad to other parts of website based on need. This should prioritize bringing in new students based on feedback from various stakeholder groups which showed that most current students, staff, and alumni use Google to find their needed page (and don't use the homepage much).
 Academic pages - moved out of landscape view because most phones aren't (and easier to adjust later). Primary purpose is to display a degree, its path, and describe both of those elements.
 Plan of Study - Displays a more detailed view of the required courses for the degree with credit hours by Semester.
 
