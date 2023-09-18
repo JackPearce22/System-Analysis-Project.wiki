@@ -1,4 +1,4 @@
 # Coffee Shop App
 
 
-![](https://github.com/JackPearce22/System-Analysis-Project/blob/main/ProjectWireframeStoryboard.jpg)
+<img src="https://github.com/JackPearce22/System-Analysis-Project/blob/main/ProjectWireframeStoryboard.jpg" alt="storyboard" width="600"/>
