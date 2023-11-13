@@ -1,5 +1,3 @@
-You will then each create a wiki post (titled: Journal 2: <methodology name>) and explain (2 pts each - 2*6 = 12):
-
 Kanban:
 
 Why it was selected as a possible methodology for the project?
@@ -28,5 +26,3 @@ Disadvantages
 It might cause some disturbance for the team seeing as they are responsible for alot.(Scrum Guide PDF)
 Would you recommend using it in full or even just parts of it for your project (and why)?
 I would not recommend using SCRUM in its entirety. I believe you should go through and choose the majority that helps further the goal. You should also consider implementing different aspects from other methodologies. 
-
-As you are working in a Team on the Project (meaning you should both have a say in what you use) - ensure you discuss your findings before answering question #3. Also ensure you cite any sources you use.  
