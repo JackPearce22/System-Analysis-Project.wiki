@@ -1,4 +1,4 @@
-Kanban:
+# Kanban
 
 > Why it was selected as a possible methodology for the project?
 - The visual organization that can be achieved through Kanban made it a possible methodology for us to choose.
@@ -13,7 +13,7 @@ Kanban:
 Source: Jason Hoffman, https://wisdomplexus.com/blogs/pros-cons-kanban/
 
 
-Scrum:
+# Scrum
 
 > Why it was selected as a possible methodology for the project?
 - Scrum was selected as a possible methodology for the project because of the adaptive environment it provides. It allows for us to set and meet our goals at a much better pace. 
